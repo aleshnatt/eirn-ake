@@ -11,7 +11,6 @@ eirn
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-*.pdf
 
 # OS Specific generated files
 .DS_Store
