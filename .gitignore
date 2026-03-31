@@ -1,0 +1,17 @@
+# C/C++ Build Artifacts
+*.o
+*.out
+eirn
+
+# LaTeX / PDF Compilation Artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+
+# OS Specific generated files
+.DS_Store
